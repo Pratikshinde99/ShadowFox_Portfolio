@@ -1,0 +1,449 @@
+/* ============================================
+   GOD-LEVEL UI ENHANCEMENTS
+   ============================================ */
+
+/* Smooth Scroll Progress Indicator */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: var(--gradient-primary);
+  z-index: 9999;
+  transition: width 0.1s ease;
+  box-shadow: 0 0 10px var(--color-cyan), 0 0 20px var(--color-purple);
+}
+
+/* Enhanced Button Styles */
+.btn {
+  position: relative;
+  overflow: hidden;
+  transform-style: preserve-3d;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn:active::after {
+  width: 300px;
+  height: 300px;
+}
+
+.btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 10px 40px rgba(0, 245, 255, 0.4);
+}
+
+.btn:active {
+  transform: translateY(-1px) scale(0.98);
+}
+
+/* Enhanced Card Hover Effects */
+.card, .project-card, .skill-category, .experience-card, .certificate-card {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover, .project-card:hover, .skill-category:hover, .experience-card:hover, .certificate-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 60px rgba(0, 245, 255, 0.3),
+              0 0 40px rgba(181, 55, 255, 0.2);
+}
+
+/* Glowing Text Effect */
+.glow-text {
+  animation: textGlowPulse 3s ease-in-out infinite;
+}
+
+@keyframes textGlowPulse {
+  0%, 100% {
+    text-shadow: 0 0 10px rgba(0, 245, 255, 0.5),
+                 0 0 20px rgba(0, 245, 255, 0.3),
+                 0 0 30px rgba(181, 55, 255, 0.2);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(0, 245, 255, 0.8),
+                 0 0 40px rgba(0, 245, 255, 0.5),
+                 0 0 60px rgba(181, 55, 255, 0.4);
+  }
+}
+
+/* Enhanced Navigation */
+.navbar {
+  backdrop-filter: blur(30px) saturate(180%);
+  -webkit-backdrop-filter: blur(30px) saturate(180%);
+}
+
+.nav-link {
+  position: relative;
+  overflow: visible;
+  padding-bottom: 5px;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--gradient-primary);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Particle Effect Enhancement */
+.particle {
+  animation: particleFloat 8s linear infinite, particleFade 4s ease-in-out infinite;
+}
+
+@keyframes particleFade {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.8; }
+}
+
+/* Enhanced Stat Items */
+.stat-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(0, 245, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.stat-item:hover::before {
+  left: 100%;
+}
+
+/* Enhanced Skill Bars */
+.skill-progress {
+  position: relative;
+  overflow: visible;
+}
+
+.skill-progress::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 10px;
+  height: 14px;
+  background: var(--color-pink);
+  border-radius: 2px;
+  box-shadow: 0 0 15px var(--color-pink);
+  animation: skillPulse 1.5s ease-in-out infinite;
+}
+
+@keyframes skillPulse {
+  0%, 100% {
+    box-shadow: 0 0 15px var(--color-pink);
+  }
+  50% {
+    box-shadow: 0 0 25px var(--color-pink), 0 0 35px var(--color-pink);
+  }
+}
+
+/* Enhanced Project Cards */
+.project-card {
+  background: linear-gradient(135deg, rgba(26, 26, 40, 0.8), rgba(18, 18, 26, 0.9));
+}
+
+.project-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(0, 245, 255, 0.1), transparent 50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+
+.project-card:hover::after {
+  opacity: 1;
+}
+
+/* Enhanced Timeline */
+.timeline-marker {
+  position: relative;
+}
+
+.timeline-marker::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--color-cyan);
+  border-radius: 50%;
+  animation: ripple 2s ease-out infinite;
+}
+
+@keyframes ripple {
+  0% {
+    width: 24px;
+    height: 24px;
+    opacity: 1;
+  }
+  100% {
+    width: 40px;
+    height: 40px;
+    opacity: 0;
+  }
+}
+
+/* Enhanced Form Inputs */
+.form-control {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(0, 245, 255, 0.3),
+              0 0 40px rgba(0, 245, 255, 0.1);
+}
+
+/* Loading Animation */
+.loading-dots {
+  display: inline-flex;
+  gap: 5px;
+}
+
+.loading-dots span {
+  width: 8px;
+  height: 8px;
+  background: var(--color-cyan);
+  border-radius: 50%;
+  animation: loadingBounce 1.4s ease-in-out infinite;
+}
+
+.loading-dots span:nth-child(1) { animation-delay: 0s; }
+.loading-dots span:nth-child(2) { animation-delay: 0.2s; }
+.loading-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes loadingBounce {
+  0%, 80%, 100% { transform: scale(0); }
+  40% { transform: scale(1); }
+}
+
+/* Enhanced Badges */
+.tech-badge, .feature-badge {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.tech-badge:hover, .feature-badge:hover {
+  transform: translateY(-3px) scale(1.1);
+  box-shadow: 0 5px 20px currentColor;
+}
+
+/* Cursor Trail Effect */
+.cursor-trail {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--color-cyan), transparent);
+  pointer-events: none;
+  opacity: 0.6;
+  animation: cursorFade 0.5s ease-out forwards;
+  z-index: 9999;
+}
+
+@keyframes cursorFade {
+  to {
+    opacity: 0;
+    transform: scale(2);
+  }
+}
+
+/* Enhanced Section Transitions */
+.page {
+  animation: pageTransition 0.5s ease-out;
+}
+
+@keyframes pageTransition {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Enhanced Scroll Animations */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Enhanced Tooltips */
+.tooltip-enhanced {
+  position: relative;
+}
+
+.tooltip-enhanced::before {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%) scale(0);
+  padding: 8px 12px;
+  background: var(--color-bg-tertiary);
+  color: var(--color-text-primary);
+  font-size: 14px;
+  border-radius: 8px;
+  white-space: nowrap;
+  opacity: 0;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+  z-index: 1000;
+  border: 1px solid var(--color-cyan);
+  box-shadow: 0 5px 20px rgba(0, 245, 255, 0.3);
+}
+
+.tooltip-enhanced::after {
+  content: '';
+  position: absolute;
+  bottom: 115%;
+  left: 50%;
+  transform: translateX(-50%) scale(0);
+  border: 6px solid transparent;
+  border-top-color: var(--color-cyan);
+  opacity: 0;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tooltip-enhanced:hover::before,
+.tooltip-enhanced:hover::after {
+  transform: translateX(-50%) scale(1);
+  opacity: 1;
+}
+
+/* Enhanced Notification */
+.notification {
+  animation: notificationSlide 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(10px);
+}
+
+@keyframes notificationSlide {
+  from {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Glassmorphism Effect */
+.glass-effect {
+  background: rgba(26, 26, 40, 0.7);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Enhanced Shadows */
+.shadow-glow-cyan {
+  box-shadow: 0 0 20px rgba(0, 245, 255, 0.3),
+              0 10px 40px rgba(0, 245, 255, 0.2);
+}
+
+.shadow-glow-purple {
+  box-shadow: 0 0 20px rgba(181, 55, 255, 0.3),
+              0 10px 40px rgba(181, 55, 255, 0.2);
+}
+
+.shadow-glow-pink {
+  box-shadow: 0 0 20px rgba(255, 46, 151, 0.3),
+              0 10px 40px rgba(255, 46, 151, 0.2);
+}
+
+/* Responsive Enhancements */
+@media (max-width: 768px) {
+  .card:hover, .project-card:hover {
+    transform: translateY(-5px) scale(1.01);
+  }
+  
+  .btn:hover {
+    transform: translateY(-2px) scale(1.01);
+  }
+}
+
+/* Performance Optimization */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Mobile Touch Improvements */
+button, a, .certificate-card, .project-card, .skill-category {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(0, 245, 255, 0.2);
+}
+
+/* Minimum Touch Target Size */
+button, a {
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hamburger Button Accessibility */
+.hamburger {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

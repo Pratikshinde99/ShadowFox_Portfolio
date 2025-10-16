@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Pratik Shinde - Aspiring Software Engineer specializing in Full-Stack Development, AI, and Cybersecurity. 9.32 CGPA | 3 Internships | 4+ Hackathons | Expert in Python, Java, React, Node.js">
+    <meta name="keywords" content="Pratik Shinde, Software Engineer, Full Stack Developer, AI Developer, Cybersecurity, Python, Java, React, Node.js, Portfolio">
+    <meta name="author" content="Pratik Shinde">
+    <meta name="theme-color" content="#0a0a0f">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Pratik Shinde - Software Engineer Portfolio">
+    <meta property="og:description" content="Aspiring Software Engineer with expertise in Full-Stack Development, AI, and Cybersecurity. View my projects, skills, and achievements.">
+    <meta property="og:url" content="https://pratikshinde.dev">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Pratik Shinde - Software Engineer">
+    <meta name="twitter:description" content="Full-Stack Developer | AI Enthusiast | Cybersecurity Expert">
+    
+    <title>Pratik Shinde - Software Engineer | Full-Stack Developer Portfolio</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link rel="stylesheet" href="css/enhancements.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+    <!-- Navigation Header -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="profile-pic-small">
+                    <img src="images/Pratik.jpg" alt="Pratik Shinde" onerror="this.style.display='none';">
+                    <span style="display: none;">PS</span>
+                </div>
+                <span class="nav-name">Pratik Shinde</span>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <section class="page hero active" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="profile-image animate-scale-in">
+                    <div class="profile-pic animate-glow-pulse">
+                        <img src="images/Pratik.jpg" alt="Pratik Shinde - Software Engineer" loading="eager" decoding="async" onerror="this.style.display='none';">
+                        <span style="display: none;">PS</span>
+                    </div>
+                </div>
+                <div class="hero-text">
+                    <h1 class="hero-title animate-fade-in">Hi, I'm <span class="highlight animate-pulse">Pratik Shinde</span></h1>
+                    <div class="typing-container animate-fade-in delay-300">
+                        <span class="typing-text" id="typing-text">Software Engineer</span>
+                        <span class="cursor">|</span>
+                    </div>
+                    <p class="hero-description animate-fade-in delay-500">Aspiring Software Engineer with strong foundations in full-stack development, AI, and cybersecurity. Looking to leverage my internship experiences and technical skills to contribute meaningfully to a tech-driven organization.</p>
+                    <div class="hero-buttons animate-fade-in delay-700">
+                        <button class="btn btn--primary view-projects-btn" onclick="navigateToProjects()" id="view-projects-btn" aria-label="View my projects">
+                            <span aria-hidden="true">📂</span> View Projects
+                        </button>
+                        <button class="btn btn--outline download-resume-btn" onclick="downloadResume()" id="download-resume-btn" aria-label="Download my resume as PDF">
+                            <span aria-hidden="true">📄</span> Download Resume
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="stats-showcase animate-fade-in delay-900">
+                <div class="stat-item animate-scale-in delay-1000">
+                    <h3>9.32</h3>
+                    <p>CGPA</p>
+                </div>
+                <div class="stat-item animate-scale-in delay-1000">
+                    <h3>89.06%</h3>
+                    <p>Diploma %</p>
+                </div>
+                <div class="stat-item animate-scale-in delay-1000">
+                    <h3>5+</h3>
+                    <p>Projects</p>
+                </div>
+                <div class="stat-item animate-scale-in delay-1000">
+                    <h3>4+</h3>
+                    <p>Hackathons</p>
+                </div>
+                <div class="stat-item animate-scale-in delay-1000">
+                    <h3>3</h3>
+                    <p>Internships</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-particles" id="particles"></div>
+    </section>
+
+    <!-- About Page -->
+    <section class="page about" id="about">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">About Me</h2>
+            <div class="about-content">
+                <div class="about-intro">
+                    <div class="about-photo animate-slide-left">
+                        <div class="profile-pic-large animate-float">
+                            <img src="images/Pratik.jpg" alt="Pratik Shinde - About Me" loading="lazy" decoding="async" onerror="this.style.display='none';">
+                            <span style="display: none;">PS</span>
+                        </div>
+                    </div>
+                    <div class="about-text animate-slide-right">
+                        <p>Aspiring Software Engineer with strong foundations in full-stack development, AI, and cybersecurity. Currently pursuing B.E. Information Technology at JSPM's Jayawantrao Sawant College of Engineering, Pune with an outstanding 9.32 CGPA.</p>
+                        <p>My journey in technology has been driven by curiosity and a desire to create meaningful solutions. With experience in multiple internships across AI, Cybersecurity, and Android Development, I continuously strive to learn and implement cutting-edge technologies.</p>
+                    </div>
+                </div>
+                
+                <div class="education-section animate-fade-in delay-300">
+                    <h3 class="subsection-title">Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item animate-slide-left delay-400">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>B.E in Information Technology</h4>
+                                <p class="institution">JSPM's Jayawantrao Sawant College of Engineering, Pune</p>
+                                <p class="grade">CGPA: 9.32/10</p>
+                                <span class="period">2024-2027</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item animate-slide-left delay-600">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h4>Diploma in Computer Engineering</h4>
+                                <p class="institution">Government Polytechnic Chh. Sambhajinagar</p>
+                                <p class="grade">Percentage: 89.06%</p>
+                                <span class="period">2021-2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="internship-section animate-fade-in delay-700">
+                    <h3 class="subsection-title">Professional Experience</h3>
+                    <div class="experience-grid">
+                        <div class="experience-card animate-scale-in delay-800">
+                            <h4>Cybersecurity Intern</h4>
+                            <p class="company">OneStop Internship</p>
+                            <span class="period">Mar 2025 – May 2025</span>
+                            <ul>
+                                <li>Developed Phishing Awareness Simulation System using Laravel</li>
+                                <li>Built Info Gathering & Recon Tool using Python and BeautifulSoup</li>
+                            </ul>
+                        </div>
+                        <div class="experience-card animate-scale-in delay-900">
+                            <h4>AI Intern</h4>
+                            <p class="company">Techsaksham Program (Microsoft & SAP)</p>
+                            <span class="period">Jan 2025 – Feb 2025</span>
+                            <ul>
+                                <li>Created AI-powered Health Assistant Chatbot using OpenAI API</li>
+                                <li>Focused on healthcare awareness in rural and semi-urban India</li>
+                            </ul>
+                        </div>
+                        <div class="experience-card animate-scale-in delay-1000">
+                            <h4>Android Developer Intern</h4>
+                            <p class="company">MountReach Solutions Pvt. Ltd.</p>
+                            <span class="period">Sep 2023 – Dec 2023</span>
+                            <ul>
+                                <li>Built 'FITHUB: Gym Management System' Android app</li>
+                                <li>Deployed as Final Year Diploma project</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Page -->
+    <section class="page skills" id="skills">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category animate-slide-left">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Python</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Java</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>JavaScript</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>HTML/CSS</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>SQL</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="80%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category animate-slide-right delay-300">
+                    <h3>Frameworks</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>React.js</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Node.js</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Next.js</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Laravel</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Flask</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="70%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category animate-slide-left delay-500">
+                    <h3>Tools</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>VS Code</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Git</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>MySQL</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Firebase</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Supabase</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Page -->
+    <section class="page projects" id="projects">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">Featured Projects</h2>
+            
+            <div class="projects-filter animate-fade-in delay-200">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="AI Development">AI Development</button>
+                <button class="filter-btn" data-filter="Cybersecurity">Cybersecurity</button>
+                <button class="filter-btn" data-filter="Android Development">Android Development</button>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card animate-fade-in hover-lift" data-category="AI Development">
+                    <div class="project-header">
+                        <h3>🤖 AI-Powered Resume Analyzer</h3>
+                        <span class="project-status">Completed</span>
+                    </div>
+                    <p class="project-description">An intelligent web application that analyzes resumes using AI, scores them against job descriptions, identifies missing skills, and provides actionable improvement suggestions. Built with modern tech stack for optimal performance.</p>
+                    <div class="project-features">
+                        <span class="feature-badge">Resume Upload</span>
+                        <span class="feature-badge">AI Analysis</span>
+                        <span class="feature-badge">Job Match Scoring</span>
+                        <span class="feature-badge">Downloadable Reports</span>
+                    </div>
+                    <div class="tech-stack">
+                        <span class="tech-badge">Next.js</span>
+                        <span class="tech-badge">Supabase</span>
+                        <span class="tech-badge">OpenAI</span>
+                        <span class="tech-badge">Tailwind CSS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Pratikshinde99/resume-analyzer" target="_blank" class="project-link">GitHub</a>
+                        <a href="https://resume-analyzer-demo.vercel.app" target="_blank" class="project-link">Live Demo</a>
+                    </div>
+                </div>
+
+                <div class="project-card animate-fade-in delay-200 hover-lift" data-category="Cybersecurity">
+                    <div class="project-header">
+                        <h3>🔐 Personal Data Guardian</h3>
+                        <span class="project-status">Completed</span>
+                    </div>
+                    <p class="project-description">AI-powered Chrome extension that detects personally identifiable information (PII) requests and saves user decisions to blockchain for an immutable audit trail. Enhances privacy protection with cutting-edge technology.</p>
+                    <div class="project-features">
+                        <span class="feature-badge">PII Detection</span>
+                        <span class="feature-badge">Blockchain Logging</span>
+                        <span class="feature-badge">Privacy Controls</span>
+                        <span class="feature-badge">Audit Trail</span>
+                    </div>
+                    <div class="tech-stack">
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">Flask</span>
+                        <span class="tech-badge">Solidity</span>
+                        <span class="tech-badge">Ethereum</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Pratikshinde99/data-guardian" target="_blank" class="project-link">GitHub</a>
+                        <a href="https://chrome.google.com/webstore" target="_blank" class="project-link">Chrome Store</a>
+                    </div>
+                </div>
+
+                <div class="project-card animate-fade-in delay-400 hover-lift" data-category="Android Development">
+                    <div class="project-header">
+                        <h3>🏋️ FITHUB: Gym Management System</h3>
+                        <span class="project-status">Completed</span>
+                    </div>
+                    <p class="project-description">Comprehensive Android application for gym member management, trainer schedules, and payment tracking. Built during MountReach internship and deployed as a real-world gym solution with full functionality.</p>
+                    <div class="project-features">
+                        <span class="feature-badge">Member Management</span>
+                        <span class="feature-badge">Trainer Scheduling</span>
+                        <span class="feature-badge">Payment Tracking</span>
+                        <span class="feature-badge">Real-time Updates</span>
+                    </div>
+                    <div class="tech-stack">
+                        <span class="tech-badge">Java</span>
+                        <span class="tech-badge">Android</span>
+                        <span class="tech-badge">XML</span>
+                        <span class="tech-badge">SQLite</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Pratikshinde99/fithub" target="_blank" class="project-link">GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card animate-fade-in delay-600 hover-lift" data-category="AI Development">
+                    <div class="project-header">
+                        <h3>🏥 AI Healthcare Assistant Chatbot</h3>
+                        <span class="project-status">Completed</span>
+                    </div>
+                    <p class="project-description">Intelligent chatbot built with Python and OpenAI API to provide symptom checking, doctor recommendations, and health guidance. Focused on increasing healthcare awareness in rural and semi-urban India.</p>
+                    <div class="project-features">
+                        <span class="feature-badge">Symptom Analysis</span>
+                        <span class="feature-badge">Doctor Recommendations</span>
+                        <span class="feature-badge">Health Guidance</span>
+                        <span class="feature-badge">Multi-language Support</span>
+                    </div>
+                    <div class="tech-stack">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">OpenAI API</span>
+                        <span class="tech-badge">Flask</span>
+                        <span class="tech-badge">NLP</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Pratikshinde99/health-bot" target="_blank" class="project-link">GitHub</a>
+                        <a href="https://health-assistant-demo.herokuapp.com" target="_blank" class="project-link">Live Demo</a>
+                    </div>
+                </div>
+
+                <div class="project-card animate-fade-in delay-800 hover-lift" data-category="Cybersecurity">
+                    <div class="project-header">
+                        <h3>🛡️ Cybersecurity Simulation Tools</h3>
+                        <span class="project-status">Completed</span>
+                    </div>
+                    <p class="project-description">Laravel-based Phishing Awareness Simulation with credential logging and redirection, plus Python-based Recon Tool for automating web metadata and vulnerability scanning. Comprehensive security toolkit.</p>
+                    <div class="project-features">
+                        <span class="feature-badge">Phishing Simulation</span>
+                        <span class="feature-badge">Vulnerability Scanning</span>
+                        <span class="feature-badge">Recon Automation</span>
+                        <span class="feature-badge">Security Analysis</span>
+                    </div>
+                    <div class="tech-stack">
+                        <span class="tech-badge">Laravel</span>
+                        <span class="tech-badge">PHP</span>
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">BeautifulSoup</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Pratikshinde99/security-tools" target="_blank" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Page -->
+    <section class="page achievements" id="achievements">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">Achievements & Hackathons</h2>
+            
+            <div class="achievements-stats animate-fade-in delay-200">
+                <div class="achievement-stat animate-scale-in delay-300">
+                    <h3>4+</h3>
+                    <p>Hackathons Participated</p>
+                </div>
+                <div class="achievement-stat animate-scale-in delay-400">
+                    <h3>Multiple</h3>
+                    <p>Certificates Earned</p>
+                </div>
+                <div class="achievement-stat animate-scale-in delay-500">
+                    <h3>9.32</h3>
+                    <p>Academic CGPA</p>
+                </div>
+            </div>
+
+            <div class="certificates-section">
+                <h3 class="subsection-title">Hackathon Certificates</h3>
+                <div class="certificates-grid animate-fade-in">
+                    <div class="certificate-card animate-slide-left hover-lift" onclick="openCertificate('TECHSURF 2025')" role="button" tabindex="0" aria-label="View TECHSURF 2025 certificate details">
+                        <div class="certificate-img">
+                            <img src="images/Techsurf.png" alt="TECHSURF 2025 Certificate" loading="lazy" decoding="async" onerror="this.style.display='none';">
+                        </div>
+                        <div class="certificate-info">
+                            <h4>🏆 TECHSURF 2025</h4>
+                            <p>ContentStack</p>
+                            <span class="certificate-type">Certificate of Excellence</span>
+                        </div>
+                    </div>
+                    
+                    <div class="certificate-card animate-slide-right delay-200 hover-lift" onclick="openCertificate('Code4EdTech Hack-A-Thon 2025')" role="button" tabindex="0" aria-label="View Code4EdTech Hack-A-Thon 2025 certificate details">
+                        <div class="certificate-img">
+                            <img src="images/Innomatics.png" alt="Code4EdTech Hack-A-Thon 2025 Certificate" loading="lazy" decoding="async" onerror="this.style.display='none';">
+                        </div>
+                        <div class="certificate-info">
+                            <h4>💡 Code4EdTech Hack-A-Thon 2025</h4>
+                            <p>Innomatics Research Labs</p>
+                            <span class="certificate-type">21st-22nd September 2025</span>
+                        </div>
+                    </div>
+                    
+                    <div class="certificate-card animate-slide-left delay-400 hover-lift" onclick="openCertificate('AETHER 2025 HACKCONQUEST')">
+                        <div class="certificate-img">
+                            <img src="images/TCET.png" alt="AETHER 2025 HACKCONQUEST Certificate" onerror="this.style.display='none';">
+                        </div>
+                        <div class="certificate-info">
+                            <h4>⚡ AETHER 2025 HACKCONQUEST</h4>
+                            <p>TCET Mumbai</p>
+                            <span class="certificate-type">26th September 2025</span>
+                        </div>
+                    </div>
+                    
+                    <div class="certificate-card animate-slide-right delay-600 hover-lift" onclick="openCertificate('BUILD-A-THON 2025')">
+                        <div class="certificate-img">
+                            <img src="images/Buildathon PCCOE Certificate.jpg" alt="BUILD-A-THON 2025 Certificate" onerror="this.style.display='none';">
+                        </div>
+                        <div class="certificate-info">
+                            <h4>🚀 BUILD-A-THON 2025</h4>
+                            <p>PCCOE</p>
+                            <span class="certificate-type">Where Agents Shape Tomorrow</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="other-achievements">
+                <h3 class="subsection-title animate-fade-in">Other Achievements</h3>
+                <div class="achievement-list animate-fade-in delay-200">
+                    <div class="achievement-item animate-slide-left delay-300">
+                        <h4>🎯 Coordinated Internal SIH Hackathon</h4>
+                        <p>Successfully coordinated and organized the Internal Smart India Hackathon at my college, managing teams, logistics, and technical aspects</p>
+                        <span class="year">2025</span>
+                    </div>
+                    <div class="achievement-item animate-slide-right delay-400">
+                        <h4>🔐 Cybersecurity & Cloud Computing Seminars</h4>
+                        <p>Attended multiple professional seminars and workshops on Cybersecurity and Cloud Computing, gaining insights into industry best practices and emerging technologies</p>
+                        <span class="year">2024-2025</span>
+                    </div>
+                    <div class="achievement-item animate-slide-left delay-500">
+                        <h4>💻 Code Clash – AlgoRhythm 2025</h4>
+                        <p>Cleared multiple coding rounds based on logic and number theory, demonstrating strong problem-solving skills</p>
+                        <span class="year">2025</span>
+                    </div>
+                    <div class="achievement-item animate-slide-right delay-600">
+                        <h4>🎓 Academic Excellence</h4>
+                        <p>Maintained consistent academic performance with 9.32 CGPA in B.E and 89.06% in Diploma (2021-2024)</p>
+                        <span class="year">2021-2025</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Page -->
+    <section class="page resume" id="resume">
+        <div class="container">
+            <h2 class="section-title">Resume</h2>
+            <div class="resume-content">
+                <div class="resume-preview">
+                    <div class="resume-placeholder">
+                        <div class="resume-icon">📄</div>
+                        <h3>Pratik Shinde</h3>
+                        <p>Software Engineer Resume</p>
+                        <p class="resume-details">Complete resume with education, experience, skills, and projects</p>
+                        <button class="btn btn--primary" onclick="downloadResume()">Download PDF</button>
+                        <a href="mailto:ps175581@gmail.com" class="btn btn--outline">Email Resume</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Page -->
+    <section class="page contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3>Email</h3>
+                        <p><a href="mailto:ps175581@gmail.com">ps175581@gmail.com</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📱</div>
+                        <h3>Phone</h3>
+                        <p><a href="tel:+918551875002">+91-8551875002</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Location</h3>
+                        <p>Pune, Maharashtra, India</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">💼</div>
+                        <h3>LinkedIn</h3>
+                        <p><a href="https://linkedin.com/in/pratik-shinde-a95a23222" target="_blank" rel="noopener noreferrer">View Profile</a></p>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Your Name</label>
+                        <input type="text" id="name" name="name" class="form-control" required autocomplete="name" placeholder="Enter your full name" minlength="2" maxlength="100" aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Your Email</label>
+                        <input type="email" id="email" name="email" class="form-control" required autocomplete="email" placeholder="your.email@example.com" aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" id="subject" name="subject" class="form-control" required placeholder="What is this about?" minlength="3" maxlength="200" aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" name="message" rows="6" class="form-control" required placeholder="Write your message here..." minlength="10" maxlength="1000" aria-required="true"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                </form>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://github.com/Pratikshinde99" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Visit my GitHub profile">GitHub</a>
+                <a href="https://linkedin.com/in/pratik-shinde-a95a23222" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Visit my LinkedIn profile">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Pratik Shinde. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Certificate Modal -->
+    <div class="modal hidden" id="certificate-modal">
+        <div class="modal-backdrop" onclick="closeCertificateModal()" aria-label="Close modal"></div>
+        <div class="modal-content" role="dialog" aria-labelledby="certificate-title" aria-modal="true">
+            <div class="modal-header">
+                <h3 id="certificate-title">Certificate Details</h3>
+                <button class="modal-close" onclick="closeCertificateModal()" aria-label="Close certificate details">&times;</button>
+            </div>
+            <div class="modal-body" id="certificate-details">
+                <!-- Certificate details will be dynamically inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
